@@ -110,3 +110,28 @@ document.addEventListener("DOMContentLoaded", function () {
 })();
 
 // #endregion information-animation
+// #region about-animation
+ (function () {
+      const options = { root: null, rootMargin: '0px', threshold: 0.2 };
+      const io = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const delay = parseInt(el.dataset.delay || 0, 10);
+        el.style.transitionDelay = delay + 'ms';
+        el.style.transform = 'translateY(0)';
+        el.style.opacity = '1';
+        observer.unobserve(el);
+      });
+      }, options);
+
+      document.querySelectorAll('[data-animate]').forEach(el => {
+      // ensure starting state (in case Tailwind classes are purged or not applied yet)
+      el.style.transform = 'translateY(20px)';
+      el.style.opacity = '0';
+      el.style.willChange = 'transform, opacity';
+      io.observe(el);
+      });
+    })();
+  
+// #endregion about-animation

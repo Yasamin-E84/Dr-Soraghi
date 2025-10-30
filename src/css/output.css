@@ -7,6 +7,7 @@
       "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
+    --color-amber-100: oklch(96.2% 0.059 95.617);
     --color-amber-200: oklch(92.4% 0.12 95.746);
     --color-white: #fff;
     --spacing: 0.25rem;
@@ -21,6 +22,7 @@
     --text-3xl: 1.875rem;
     --text-3xl--line-height: calc(2.25 / 1.875);
     --radius-2xl: 1rem;
+    --ease-out: cubic-bezier(0, 0, 0.2, 1);
     --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
     --default-transition-duration: 150ms;
     --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
@@ -193,6 +195,18 @@
   .top-0 {
     top: calc(var(--spacing) * 0);
   }
+  .right-2 {
+    right: calc(var(--spacing) * 2);
+  }
+  .right-4 {
+    right: calc(var(--spacing) * 4);
+  }
+  .right-8 {
+    right: calc(var(--spacing) * 8);
+  }
+  .bottom-0 {
+    bottom: calc(var(--spacing) * 0);
+  }
   .left-0 {
     left: calc(var(--spacing) * 0);
   }
@@ -234,6 +248,9 @@
   }
   .grid {
     display: grid;
+  }
+  .inline-block {
+    display: inline-block;
   }
   .table {
     display: table;
@@ -343,6 +360,12 @@
   .max-w-\[600px\] {
     max-width: 600px;
   }
+  .max-w-\[728\[px\]\] {
+    max-width: 728[px];
+  }
+  .max-w-\[728px\] {
+    max-width: 728px;
+  }
   .border-collapse {
     border-collapse: collapse;
   }
@@ -374,6 +397,10 @@
     --tw-translate-y: calc(var(--spacing) * 6);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
+  .translate-y-8 {
+    --tw-translate-y: calc(var(--spacing) * 8);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
   .translate-y-20 {
     --tw-translate-y: calc(var(--spacing) * 20);
     translate: var(--tw-translate-x) var(--tw-translate-y);
@@ -402,6 +429,9 @@
   .justify-center {
     justify-content: center;
   }
+  .gap-2 {
+    gap: calc(var(--spacing) * 2);
+  }
   .gap-4 {
     gap: calc(var(--spacing) * 4);
   }
@@ -420,6 +450,12 @@
   .gap-\[16px\] {
     gap: 16px;
   }
+  .gap-\[23\.299999237060547\] {
+    gap: 23.299999237060547;
+  }
+  .gap-\[23\.299999237060547px\] {
+    gap: 23.299999237060547px;
+  }
   .gap-\[24px\] {
     gap: 24px;
   }
@@ -428,6 +464,18 @@
   }
   .gap-\[48px\] {
     gap: 48px;
+  }
+  .gap-x-4 {
+    column-gap: calc(var(--spacing) * 4);
+  }
+  .gap-x-\[16px\] {
+    column-gap: 16px;
+  }
+  .gap-y-1 {
+    row-gap: calc(var(--spacing) * 1);
+  }
+  .gap-y-2 {
+    row-gap: calc(var(--spacing) * 2);
   }
   .gap-y-4 {
     row-gap: calc(var(--spacing) * 4);
@@ -461,6 +509,9 @@
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
+  .border-amber-100 {
+    border-color: var(--color-amber-100);
+  }
   .border-secondary {
     border-color: var(--color-secondary);
   }
@@ -487,6 +538,15 @@
   }
   .p-\[24px\] {
     padding: 24px;
+  }
+  .p-\[80px\] {
+    padding: 80px;
+  }
+  .px-2 {
+    padding-inline: calc(var(--spacing) * 2);
+  }
+  .px-4 {
+    padding-inline: calc(var(--spacing) * 4);
   }
   .px-\[12px\] {
     padding-inline: 12px;
@@ -524,6 +584,9 @@
   .text-center {
     text-align: center;
   }
+  .text-right {
+    text-align: right;
+  }
   .font-number {
     font-family: var(--font-number);
   }
@@ -534,14 +597,39 @@
     font-size: var(--text-2xl);
     line-height: var(--tw-leading, var(--text-2xl--line-height));
   }
+  .text-base {
+    font-size: var(--text-base);
+    line-height: var(--tw-leading, var(--text-base--line-height));
+  }
+  .text-\[1px\] {
+    font-size: 1px;
+  }
+  .text-\[10px\] {
+    font-size: 10px;
+  }
+  .text-\[12px\] {
+    font-size: 12px;
+  }
   .text-\[14px\] {
     font-size: 14px;
+  }
+  .text-\[15px\] {
+    font-size: 15px;
   }
   .text-\[16px\] {
     font-size: 16px;
   }
+  .text-\[18px\] {
+    font-size: 18px;
+  }
   .text-\[20px\] {
     font-size: 20px;
+  }
+  .text-\[22px\] {
+    font-size: 22px;
+  }
+  .text-\[24px\] {
+    font-size: 24px;
   }
   .leading-7 {
     --tw-leading: calc(var(--spacing) * 7);
@@ -582,6 +670,9 @@
   .text-\[\#1E2939\] {
     color: #1E2939;
   }
+  .text-\[\#4A5565\] {
+    color: #4A5565;
+  }
   .text-\[\#606F85\] {
     color: #606F85;
   }
@@ -608,6 +699,10 @@
   }
   .shadow {
     --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-2xl {
+    --tw-shadow: 0 25px 50px -12px var(--tw-shadow-color, rgb(0 0 0 / 0.25));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
   .shadow-lg {
@@ -664,6 +759,10 @@
     --tw-duration: 500ms;
     transition-duration: 500ms;
   }
+  .duration-700 {
+    --tw-duration: 700ms;
+    transition-duration: 700ms;
+  }
   .duration-1000 {
     --tw-duration: 1000ms;
     transition-duration: 1000ms;
@@ -671,6 +770,10 @@
   .ease-in-out {
     --tw-ease: var(--ease-in-out);
     transition-timing-function: var(--ease-in-out);
+  }
+  .ease-out {
+    --tw-ease: var(--ease-out);
+    transition-timing-function: var(--ease-out);
   }
   .group-hover\:translate-x-0 {
     &:is(:where(.group):hover *) {
@@ -875,6 +978,11 @@
       display: none;
     }
   }
+  .mobile\:w-90 {
+    @media (width >= 340px) {
+      width: calc(var(--spacing) * 90);
+    }
+  }
   .mobile\:w-\[24px\] {
     @media (width >= 340px) {
       width: 24px;
@@ -958,6 +1066,11 @@
   .mobile\:pl-0 {
     @media (width >= 340px) {
       padding-left: calc(var(--spacing) * 0);
+    }
+  }
+  .mobile\:text-center {
+    @media (width >= 340px) {
+      text-align: center;
     }
   }
   .mobile\:text-2xl {
@@ -1143,6 +1256,21 @@
   .desktop\:w-\[600px\] {
     @media (width >= 1024px) {
       width: 600px;
+    }
+  }
+  .desktop\:w-\[700px\] {
+    @media (width >= 1024px) {
+      width: 700px;
+    }
+  }
+  .desktop\:w-\[800px\] {
+    @media (width >= 1024px) {
+      width: 800px;
+    }
+  }
+  .desktop\:w-\[900px\] {
+    @media (width >= 1024px) {
+      width: 900px;
     }
   }
   .desktop\:w-full {

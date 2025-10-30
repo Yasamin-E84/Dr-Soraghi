@@ -11,9 +11,9 @@
 
 <body class="box-border">
   <!--#region main-->
-  <main class="w-screen min-h-screen">
+  <main>
     <!--#region header-->
-    <header class="flex justify-between items-center p-6 w-full box-border overflow-x-hidden">
+    <header class="flex justify-between items-center p-6 w-full box-border">
       <!--#region header-right-->
       <div class="header-right flex items-center gap-4">
         <img src="./src/img/header/logo.png" alt="Dr Soraghi Logo" class="header-logo mobile:w-[40px] desktop:w-[48px]">
@@ -92,7 +92,7 @@
     <!--#endregion header-->
     <!--#region banner-->
     <div
-      class="banner flex mobile:flex-col desktop:flex-row desktop:mt-[48px] mobile:mt-[12px] justify-center items-center gap-[32px] box-border overflow-x-hidden">
+      class="banner flex mobile:flex-col desktop:flex-row desktop:mt-[48px] mobile:mt-[12px] justify-center items-center gap-[32px]">
       <div
         class="banner-text opacity-0 translate-y-20 transition-all duration-1000 flex flex-col justify-center desktop:items-start mobile:items-center desktop:gap-[24px] mobile:gap-[16px] px-[24px] mobile:mt-[32px] desktop:mt-0">
         <h2
@@ -123,7 +123,7 @@
     </div>
     <!--#endregion banner-->
     <!--#region information-->
-    <div class="information py-[16px] desktop:px-[120px] desktop:mt-[16px] mobile:mt-[8px] box-border overflow-x-hidden">
+    <div class="information py-[16px] desktop:px-[120px] desktop:mt-[16px] mobile:mt-[8px] overflow-x-hidden">
       <div class="information py-4 desktop:px-[120px] desktop:mt-4 mobile:mt-2">
         <div class="information-center flex mobile:flex-col desktop:flex-row mx-auto justify-center items-center gap-6">
           <div
@@ -163,7 +163,7 @@
     </div>
     <!--#endregion information-->
     <!--#region services-->
-    <div class="services py-[16px] desktop:px-[120px] desktop:mt-[16px] mobile:mt-[8px] box-border overflow-x-hidden">
+    <div class="services py-[16px] desktop:px-[120px] desktop:mt-[16px] mobile:mt-[8px]">
       <!--#region services-header-->
       <div class="services-header flex flex-col justify-center items-center gap-4 mb-8">
         <h2 class="font-text font-700 desktop:text-[24px] mobile:text-2xl leading-[120%] text-primary text-center">
@@ -239,18 +239,65 @@
     </div>
     <!--#endregion services-->
     <!--#region about-->
-    <div class="about py-[16px] desktop:px-[120px] desktop:mt-[16px] mobile:mt-[8px] box-border overflow-x-hidden">
+    <div
+      class="about py-[16px] desktop:px-[120px] desktop:mt-[16px] mobile:mt-[8px] flex desktop:flex-row mobile:flex-col justify-center items-center gap-8">
       <!--#region about-img-->
-      <div class="about-img relative">
-        <img src="./src/img/about/about-img.png" alt="" class="desktop:w-[500px] mobile:[400px]">
-        <div class="w-[239px] h-[101px] bg-white absolute z-10 rounded-[16px] p-[24px]"></div>
+      <div class="about-img relative opacity-0 translate-y-8 transition-all duration-700 ease-out" data-animate data-delay="0">
+      <img src="./src/img/about/about-img.png" alt="" class="desktop:w-[800px] mobile:[400px]">
+      <div
+        class="w-[239px] h-[101px] bg-white justify-center items-center absolute z-10 rounded-[16px] p-[24px] bottom-0 right-8 shadow shadow-2xl flex flex-row gap-x-[16px]">
+        <div class="floating-award-right"><img src="./src/img/about/float.svg" alt=""></div>
+        <div class="floating-award-left flex flex-col justify-center items-center gap-y-2"><span
+          class="text-[#4A5565] font-400 leading-[28px] font-text text-center">رتبه برتر</span>
+        <h4 class="font-text font-500 leading-[100%] text-[16px] text-primary">فوق تخصص گوارش</h4></div>
+      </div>
       </div>
       <!--#endregion about-img-->
       <!--#region about-text-->
-      <div class="about-text"></div>
+      <div class="about-text flex flex-col gap-[24px] px-4 opacity-0 translate-y-8 transition-all duration-700 ease-out" data-animate data-delay="150">
+      <h2 class="font-text font-700 leading-[100%] desktop:text-right mobile:text-center text-primary text-[22px]">
+        درباره دکتر سراقی</h2>
+      <p class="font-text font-500 text-right max-w-[728px] text-[15px] mobile:text-[12px] leading-[160%]">دکتر
+        عبدالرضا سراقی فوق تخصص
+        گوارش و کبد با بیش از ۲۵ سال تجربه در تشخیص و درمان بیماری‌های دستگاه گوارش. تحصیلات تخصصی و فوق تخصصی ایشان
+        در معتبرترین دانشگاه‌های کشور و خارج از کشور بوده است.
+      </p>
+      <div class="about-check">
+        <ul class="flex flex-col gap-4">
+        <li class="flex items-center gap-2 flex gap-x-4">
+          <img src="./src/img/about/check.svg" alt="">
+          <span class="font-text font-400 desktop:text-[12px] mobile:text-[10px] leading-[160%] text-[#606F85] ">
+          فوق تخصص گوارش و کبد از دانشگاه بقیۀ الله تهران</span>
+        </li>
+        <li class="flex items-center gap-2 flex gap-x-4">
+          <img src="./src/img/about/check.svg" alt="">
+          <span
+          class="font-text font-400 desktop:text-[12px] mobile:text-[10px] leading-[160%] text-[#606F85] flex gap-x-4">
+          ۲۵ سال تجربه بالینی</span>
+        </li>
+        <li class="flex items-center gap-2 flex gap-x-4">
+          <img src="./src/img/about/check.svg" alt="">
+          <span
+          class="font-text font-400 desktop:text-[12px] mobile:text-[10px] leading-[160%] text-[#606F85] flex gap-x-4">عضو
+          انجمن گوارش و کبد ایران</span>
+        </li>
+        <li class="flex items-center gap-2 flex gap-x-4">
+          <img src="./src/img/about/check.svg" alt="">
+          <span
+          class="font-text font-400 desktop:text-[12px] mobile:text-[10px] leading-[160%] text-[#606F85] flex gap-x-4">انجام
+          بیش از ۵۰۰۰ آندوسکوپی موفق</span>
+        </li>
+        </ul>
+      </div>
+      </div>
       <!--#endregion about-text-->
     </div>
     <!--#endregion about-->
+    <!--#region thesis-->
+    <div class="thesis desktop:w-90% mobile:w-90% mx-auto p-[80px] bg-white">
+      div.thesis
+    </div>
+    <!--#endregion thesis-->
   </main>
   <!--#endregion main-->
   <!--#region script-->
