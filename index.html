@@ -607,7 +607,7 @@
           برای رزرو نوبت یا دریافت مشاوره با ما در تماس باشید </p>
       </div>
       <div class="location-content flex mobile:flex-col desktop:flex-row justify-center items-center gap-8">
-        <div class="location-content-info flex flex-col gap-y-[24px] w-1/2">
+        <div class="location-content-info flex flex-col gap-y-[24px] desktop:w-1/2 mobile:w-[80%]">
           <div
             class="location-info-address w-full h-auto border-box p-[24px] rounded-[14px] border-1 border-[#0000001A] bg-white flex flex-row gap-4 justify-start items-center">
             <div class="bg-[#1E3A8A1A] rounded-10px desktop:w-[48px] desktop:h-[48px] mobile:w-[32px]"><img
@@ -639,12 +639,76 @@
             </div>
           </div>
         </div>
-        <div class="location-content-map w-1/2">
+        <div class="location-content-map desktop:w-1/2 mobile:w-[80%]">
           <img src="./src/img/location/map.png" alt="">
         </div>
       </div>
     </div>
     <!--#endregion location-->
+    <!--#region footer-->
+    <footer class="bg-[#101828] flex flex-col justify-center items-center py-[32px] mt-[48px] gap-[32px]">
+      <div class="footer-top flex desktop:flex-row mobile:flex-col justify-center items-center gap-[80px]">
+        <div class="footer-logos flex-col gap-[16px] flex justify-start items-center">
+          <div class="flex justify-center items-center gap-x-2"><img src="./src/img/footer/logo.svg" alt="">
+            <h3 class="font-text text-white leading-[120%] font-700 text-[20px]">دکتر عبدالرضا سراقی</h3>
+          </div>
+          <p class="font-text text-white leading-[100%] font-500 text-[12px] text-right max-w-[300px]">ارائه خدمات تخصصی
+            گوارش و کبد با بهره‌گیری از جدیدترین تجهیزات پزشکی و تیم متخصص
+          </p>
+          <div class="apps flex gap-[12px] items-center justify-center">
+            <img src="./src/img/footer/insta.svg" alt="" class="">
+            <img src="./src/img/footer/x.svg" alt="" class="">
+            <img src="./src/img/footer/linkedin.svg" alt="" class="">
+            <img src="./src/img/footer/facebook.svg" alt="" class="">
+          </div>
+        </div>
+        <div class="footer-access-service flex flex-row gap-[32px] justify-center items-center">
+          <div class="footer-access flex flex-col gap-[12px] justify-start items-center">
+            <h4 class="font-text font-700 leading-[120%] text-white text-[16px]">دسترسی سریع</h4>
+            <span class="font-text font-500 leading-[100%] text-[#99A1AF] text-[12px]">خانه</span>
+            <span class="font-text font-500 leading-[100%] text-[#99A1AF] text-[12px]">خدمات</span>
+            <span class="font-text font-500 leading-[100%] text-[#99A1AF] text-[12px]">درباره ما</span>
+            <span class="font-text font-500 leading-[100%] text-[#99A1AF] text-[12px]">پزشکان</span>
+            <span class="font-text font-500 leading-[100%] text-[#99A1AF] text-[12px]">تماس</span>
+          </div>
+          <div class="footer-services flex flex-row gap-[8px] justify-center items-start"></div>
+          <div class="footer-contact flex flex-col gap-[12px] justify-start items-center">
+            <h4 class="font-text font-700 leading-[120%] text-white text-[16px]">خدمات ما</h4>
+            <span class="font-text font-500 leading-[100%] text-[#99A1AF] text-[12px]">آندوسکوپی</span>
+            <span class="font-text font-500 leading-[100%] text-[#99A1AF] text-[12px]">کولونوسکوپی</span>
+            <span class="font-text font-500 leading-[100%] text-[#99A1AF] text-[12px]">درمان رفلاکس</span>
+            <span class="font-text font-500 leading-[100%] text-[#99A1AF] text-[12px]">بیماری‌های کبد</span>
+            <span class="font-text font-500 leading-[100%] text-[#99A1AF] text-[12px]">درمان دارویی</span>
+          </div>
+        </div>
+        <div class="footer-contact flex-col gap-[16px] flex justify-start items-center">
+          <h4 class="font-text text-white leading-[120%] font-700 text-[16px]">اطلاعات تماس</h4>
+          <div class="flex flex-col gap-2 justify-start items-start">
+            <div class="location flex flex-row gap-4 justify-start items-center">
+              <img src="./src/img/footer/location.svg" alt="">
+              <span class="font-text text-[#99A1AF] leading-[100%] font-500 text-[12px]">تهران ملاصدرا - خیابان شیراز
+                شمالی- کلینیک غرب - پلاک 185</span>
+            </div>
+            <div class="call flex flex-row gap-4 justify-start items-center">
+              <img src="./src/img/footer/phone.svg" alt="" class="w-[20px]">
+              <span class="font-text text-[#99A1AF] leading-[100%] font-500 text-[12px]">۰۲۱-۸۸۷۷۶۶۵۵</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <hr class="bg-[#1E2939] w-[80%] mobile:hidden desktop:block h-[1px]">
+      <div class="footer-bottom flex flex-row gap-4 justify-between items-center w-[80%]">
+        <span class="font-text text-[#99A1AF] leading-[100%] font-500 text-[12px]">تمامی حقوق این سایت متعلق به دکتر
+          سراقی می‌باشد.</span>
+
+        <div class="copywritting flex flex-row gap-4 justify-between items-center">
+          <span class="font-text text-[#99A1AF] leading-[100%] font-500 text-[10px]">شرایط استفاده </span>
+          <span class="font-text text-[#99A1AF] leading-[100%] font-500 text-[10px]">حریم خصوصی </span>
+          <span class="font-text text-[#99A1AF] leading-[100%] font-500 text-[10px]">قوانین </span>
+        </div>
+      </div>
+    </footer>
+    <!--#endregion footer-->
   </main>
   <!--#endregion main-->
   <!--#region script-->
@@ -654,3 +718,5 @@
 </body>
 
 </html>
+</ul>
+</div>
