@@ -9,6 +9,10 @@
       "Courier New", monospace;
     --color-amber-100: oklch(96.2% 0.059 95.617);
     --color-amber-200: oklch(92.4% 0.12 95.746);
+    --color-slate-200: oklch(92.9% 0.013 255.508);
+    --color-slate-500: oklch(55.4% 0.046 257.417);
+    --color-slate-900: oklch(20.8% 0.042 265.755);
+    --color-black: #000;
     --color-white: #fff;
     --spacing: 0.25rem;
     --text-base: 1rem;
@@ -231,6 +235,12 @@
   .mt-\[16px\] {
     margin-top: 16px;
   }
+  .mt-\[24px\] {
+    margin-top: 24px;
+  }
+  .mt-\[32px\] {
+    margin-top: 32px;
+  }
   .mt-\[48px\] {
     margin-top: 48px;
   }
@@ -270,6 +280,12 @@
   .h-\[101px\] {
     height: 101px;
   }
+  .h-\[430px\] {
+    height: 430px;
+  }
+  .h-\[4430px\] {
+    height: 4430px;
+  }
   .h-auto {
     height: auto;
   }
@@ -306,6 +322,9 @@
   .w-\[56px\] {
     width: 56px;
   }
+  .w-\[80\%\] {
+    width: 80%;
+  }
   .w-\[132px\] {
     width: 132px;
   }
@@ -317,6 +336,9 @@
   }
   .w-\[239px\] {
     width: 239px;
+  }
+  .w-\[300px\] {
+    width: 300px;
   }
   .w-\[358\] {
     width: 358;
@@ -489,11 +511,17 @@
   .overflow-y-auto {
     overflow-y: auto;
   }
+  .rounded {
+    border-radius: 0.25rem;
+  }
   .rounded-2xl {
     border-radius: var(--radius-2xl);
   }
   .rounded-\[8px\] {
     border-radius: 8px;
+  }
+  .rounded-\[12px\] {
+    border-radius: 12px;
   }
   .rounded-\[14px\] {
     border-radius: 14px;
@@ -532,6 +560,9 @@
   }
   .object-contain {
     object-fit: contain;
+  }
+  .p-1 {
+    padding: calc(var(--spacing) * 1);
   }
   .p-6 {
     padding: calc(var(--spacing) * 6);
@@ -580,6 +611,9 @@
   }
   .py-\[64px\] {
     padding-block: 64px;
+  }
+  .pb-\[32px\] {
+    padding-bottom: 32px;
   }
   .text-center {
     text-align: center;
@@ -667,6 +701,10 @@
     --tw-leading: 160%;
     line-height: 160%;
   }
+  .leading-\[1100\%\] {
+    --tw-leading: 1100%;
+    line-height: 1100%;
+  }
   .text-\[\#1E2939\] {
     color: #1E2939;
   }
@@ -712,6 +750,30 @@
   .shadow-md {
     --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 2px 4px -2px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-black {
+    --tw-shadow-color: #000;
+    @supports (color: color-mix(in lab, red, red)) {
+      --tw-shadow-color: color-mix(in oklab, var(--color-black) var(--tw-shadow-alpha), transparent);
+    }
+  }
+  .shadow-slate-200 {
+    --tw-shadow-color: oklch(92.9% 0.013 255.508);
+    @supports (color: color-mix(in lab, red, red)) {
+      --tw-shadow-color: color-mix(in oklab, var(--color-slate-200) var(--tw-shadow-alpha), transparent);
+    }
+  }
+  .shadow-slate-500 {
+    --tw-shadow-color: oklch(55.4% 0.046 257.417);
+    @supports (color: color-mix(in lab, red, red)) {
+      --tw-shadow-color: color-mix(in oklab, var(--color-slate-500) var(--tw-shadow-alpha), transparent);
+    }
+  }
+  .shadow-slate-900 {
+    --tw-shadow-color: oklch(20.8% 0.042 265.755);
+    @supports (color: color-mix(in lab, red, red)) {
+      --tw-shadow-color: color-mix(in oklab, var(--color-slate-900) var(--tw-shadow-alpha), transparent);
+    }
   }
   .outline {
     outline-style: var(--tw-outline-style);
@@ -1118,6 +1180,11 @@
       font-size: 14px;
     }
   }
+  .mobile\:text-\[16px\] {
+    @media (width >= 340px) {
+      font-size: 16px;
+    }
+  }
   .mobile\:text-\[18px\] {
     @media (width >= 340px) {
       font-size: 18px;
@@ -1368,6 +1435,11 @@
   .desktop\:text-\[14px\] {
     @media (width >= 1024px) {
       font-size: 14px;
+    }
+  }
+  .desktop\:text-\[16px\] {
+    @media (width >= 1024px) {
+      font-size: 16px;
     }
   }
   .desktop\:text-\[18px\] {
