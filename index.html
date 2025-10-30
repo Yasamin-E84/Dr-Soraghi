@@ -6,15 +6,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dr Soraghi</title>
   <link rel="stylesheet" href="./src/css/output.css">
-  <link rel="stylesheet" href="./src/css/output.css">
   <link rel="shortcut icon" href="./src/img/header/favicon.ico" type="image/x-icon">
 </head>
 
-<body>
+<body class="box-border">
   <!--#region main-->
-  <main class="w-screen h-screen">
+  <main class="w-screen min-h-screen">
     <!--#region header-->
-    <header class="flex justify-between items-center p-6">
+    <header class="flex justify-between items-center p-6 w-full box-border overflow-x-hidden">
       <!--#region header-right-->
       <div class="header-right flex items-center gap-4">
         <img src="./src/img/header/logo.png" alt="Dr Soraghi Logo" class="header-logo mobile:w-[40px] desktop:w-[48px]">
@@ -58,32 +57,206 @@
       </div>
       <!--#endregion header-desktop-left-->
       <!--#region header-mobile-left-->
-      <div class="mobile-hamburger desktop:hidden mobile:visible">
+      <div class="mobile-hamburger desktop:hidden mobile:visible ">
         <div class="mobile-hamburger-icon group"></div>
-          <img src="./src/img/header/menu.svg" alt="Menu Icon" class="w-[24px] h-[24px] cursor-pointer peer">
-          <div class="fixed top-0 left-0 h-screen w-64 bg-white shadow-lg transform -translate-x-full peer-hover:translate-x-0 hover:translate-x-0 transition-transform duration-300 ease-in-out flex flex-col justify-between p-6">
-        <nav class="flex flex-col gap-6">
-          <div class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">خانه</div>
-          <div class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">خدمات</div>
-          <div class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">درباره‌ما</div>
-          <div class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">پزشکان</div>
-          <div class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">تماس</div>
-        </nav>
-        <div class="w-full h-[36px] rounded-[8px] bg-primary flex px-[12px] py-[8px] gap-[8px] items-center justify-center cursor-pointer hover:opacity-90 transition-all duration-200">
-          <img src="./src/img/header/signin.svg" alt="">
-          <span class="font-text font-500 leading-[100%] text-[14px] text-white">ورود / ثبت‌نام</span>
-        </div>
+        <img src="./src/img/header/menu.svg" alt="Menu Icon" class="w-[24px] h-[24px] cursor-pointer peer">
+        <div
+          class="fixed top-0 left-0 h-screen w-64 bg-white shadow-lg transform -translate-x-full peer-hover:translate-x-0 hover:translate-x-0 transition-transform duration-300 ease-in-out flex flex-col justify-between p-6">
+          <nav class="flex flex-col gap-6">
+            <div
+              class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">
+              خانه</div>
+            <div
+              class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">
+              خدمات</div>
+            <div
+              class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">
+              درباره‌ما</div>
+            <div
+              class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">
+              پزشکان</div>
+            <div
+              class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">
+              تماس</div>
+          </nav>
+          <div
+            class="w-full h-[36px] rounded-[8px] bg-primary flex px-[12px] py-[8px] gap-[8px] items-center justify-center cursor-pointer hover:opacity-90 transition-all duration-200">
+            <img src="./src/img/header/signin.svg" alt="">
+            <span class="font-text font-500 leading-[100%] text-[14px] text-white">ورود / ثبت‌نام</span>
           </div>
         </div>
+      </div>
       </div>
       <!--#endregion header-mobile-left-->
     </header>
     <!--#endregion header-->
     <!--#region banner-->
-    <div class="banner flex mobile:flex-col desktop:flex-row "></div>
+    <div
+      class="banner flex mobile:flex-col desktop:flex-row desktop:mt-[48px] mobile:mt-[12px] justify-center items-center gap-[32px] box-border overflow-x-hidden">
+      <div
+        class="banner-text opacity-0 translate-y-20 transition-all duration-1000 flex flex-col justify-center desktop:items-start mobile:items-center desktop:gap-[24px] mobile:gap-[16px] px-[24px] mobile:mt-[32px] desktop:mt-0">
+        <h2
+          class="font-text font-700 desktop:text-[24px] mobile:text-3xl leading-[80%] text-primary text-center desktop:text-right">
+          دکتر عبدالرضا سراقی</h2>
+        <h2
+          class="font-text font-700 desktop:text-[18px] mobile:text-3xl leading-80%] text-secondary text-center desktop:text-right">
+          فوق تخصص گوارش و کبد </h2>
+        <p
+          class="font-text font-400 desktop:text-[14px] mobile:text-base leading-[160%] text-[#606F85] text-center desktop:text-right max-w-[500px]">
+          ارائه خدمات تخصصی گوارش، کبد و آندوسکوپی با بیش از ۱۵ سال تجربه. بهترین مراقبت‌های پزشکی برای سلامت دستگاه
+          گوارش شما. </p>
+        <div class="banner-buttons flex flex-row gap-[16px]">
+          <div
+            class="w-[143px] h-[48px] rounded-[8px] bg-primary flex py-[24px] px-[12px] gap-[8px] items-center justify-center cursor-pointer hover:opacity-90 transition-all duration-200">
+            <img src="./src/img/banner/appointment.svg" alt="">
+            <span class="font-text font-500 leading-[100%] text-[14px] text-white ">رزرو نوبت</span>
+          </div>
+          <div
+            class="w-[143px] h-[48px] rounded-[8px] bg-secondary flex py-[24px] px-[12px] gap-[8px] items-center justify-center cursor-pointer hover:opacity-90 transition-all duration-200">
+            <span class="font-text font-500 leading-[100%] text-[14px] text-white ">مشاوره رایگان</span>
+          </div>
+        </div>
+      </div>
+      <div class="banner-img opacity-0 translate-y-20 transition-all duration-1000 delay-500">
+        <img src="./src/img/banner/dr-banner.png" alt="" class="desktop:w-[600px] mobile:w-[400px]">
+      </div>
+    </div>
     <!--#endregion banner-->
+    <!--#region information-->
+    <div class="information py-[16px] desktop:px-[120px] desktop:mt-[16px] mobile:mt-[8px] box-border overflow-x-hidden">
+      <div class="information py-4 desktop:px-[120px] desktop:mt-4 mobile:mt-2">
+        <div class="information-center flex mobile:flex-col desktop:flex-row mx-auto justify-center items-center gap-6">
+          <div
+            class="info-card mobile:w-[358px] desktop:w-[500px] h-full p-6 gap-6 flex flex-col justify-center items-center bg-white shadow-md rounded-2xl opacity-0 translate-y-6 translate-x-6 transition-all duration-500 border-1 border-transparent hover:-translate-y-3 hover:shadow-lg hover:border-primary">
+            <img src="./src/img/information/experience.svg" alt="">
+            <h3 class="font-text font-600 text-[20px] leading-7 text-[#1E2939] text-center mt-4">
+              ۱۸,۰۰۰ +</h3>
+            <p class="font-text font-400 text-[14px] leading-[160%] text-[#606F85] text-center mt-2">
+              بیماران راضی</p>
+          </div>
+          <div
+            class="info-card mobile:w-[358px] desktop:w-[500px] h-full p-6 gap-6 flex flex-col justify-center items-center bg-white shadow-md rounded-2xl opacity-0 translate-y-6 translate-x-6 transition-all duration-500 hover:-translate-y-3 hover:shadow-lg hover:border-primary">
+            <img src="./src/img/information/patient.svg" alt="">
+            <h3 class="font-number font-600 text-[20px] leading-7 text-[#1E2939] text-center mt-4">
+              50 +</h3>
+            <p class="font-text font-400 text-[14px] leading-[160%] text-[#606F85] text-center mt-2">
+              درمان ریفلاکس موفق</p>
+          </div>
+          <div
+            class="info-card mobile:w-[358px] desktop:w-[500px] h-full p-6 gap-6 flex flex-col justify-center items-center bg-white shadow-md rounded-2xl opacity-0 translate-y-6 translate-x-6 transition-all duration-500 hover:-translate-y-3 hover:shadow-lg hover:border-primary">
+            <img src="./src/img/information/expierence.svg" alt="">
+            <h3 class="font-text font-600 text-[20px] leading-7 text-[#1E2939] text-center mt-4">
+              ۲۵ سال +</h3>
+            <p class="font-text font-400 text-[14px] leading-[160%] text-[#606F85] text-center mt-2">
+              سال تجربه</p>
+          </div>
+          <div
+            class="info-card mobile:w-[358px] desktop:w-[500px] h-full p-6 gap-6 flex flex-col justify-center items-center bg-white shadow-md rounded-2xl opacity-0 translate-y-6 translate-x-6 transition-all duration-500 hover:-translate-y-3 hover:shadow-lg hover:border-primary">
+            <img src="./src/img/information/satisfication.svg" alt="">
+            <h3 class="font-number font-600 text-[20px] leading-7 text-[#1E2939] text-center mt-4">
+              98% +</h3>
+            <p class="font-text font-400 text-[14px] leading-[160%] text-[#606F85] text-center mt-2">
+              رضایت بیماران</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--#endregion information-->
+    <!--#region services-->
+    <div class="services py-[16px] desktop:px-[120px] desktop:mt-[16px] mobile:mt-[8px] box-border overflow-x-hidden">
+      <!--#region services-header-->
+      <div class="services-header flex flex-col justify-center items-center gap-4 mb-8">
+        <h2 class="font-text font-700 desktop:text-[24px] mobile:text-2xl leading-[120%] text-primary text-center">
+          خدمات دکتر سراقی</h2>
+        <p
+          class="font-text font-400 desktop:text-[14px] mobile:text-[12px] leading-[120%] text-[#606F85] text-center max-w-[600px]">
+          ارائه کامل‌ترین خدمات تخصصی گوارش و کبد با بهره‌گیری از جدیدترین تجهیزات پزشکی </p>
+      </div>
+      <!--#endregion services-header-->
+      <!--#region services-content-->
+      <div
+        class="services-center grid desktop:grid-cols-3 mobile:grid-cols-1 mx-auto justify-center items-center gap-y-4">
+        <div
+          class="service-card desktop:w-[90%] mobile:w-[60%] mx-auto p-[24px] rounded-[14px] bg-white shadow flex flex-col gap-4 hover:shadow-lg transition-all duration-200 cursor-pointer hover:-translate-y-3 hover:scale-101"
+          style="opacity:0; transform:translateY(20px);">
+          <img src="./src/img/services/endo.svg" alt="" class="w-[40px]">
+          <h3 class="font-text font-600 desktop:text-[20px] mobile:text-xl leading-7 text-primary">
+            کولونوسکوپی</h3>
+          <p class="font-text font-400 desktop:text-[14px] mobile:text-base leading-[160%] text-[#606F85]">
+            آندوسکوپی فوق تخصصی با دستگاه‌های مدرن و بی‌هوشی کامل</p>
+        </div>
+        <div
+          class="service-card desktop:w-[90%] mobile:w-[60%] mx-auto p-[24px] rounded-[14px] bg-white shadow flex flex-col gap-4 hover:shadow-lg transition-all duration-200 cursor-pointer hover:-translate-y-3 hover:scale-101"
+          style="opacity:0; transform:translateY(20px);">
+          <img src="./src/img/services/colon.svg" alt="" class="w-[40px]">
+          <h3 class="font-text font-600 desktop:text-[20px] mobile:text-xl leading-7 text-primary">
+            آندوسکوپی</h3>
+          <p class="font-text font-400 desktop:text-[14px] mobile:text-base leading-[160%] text-[#606F85]">
+            بررسی و تشخیص بیماری‌های روده بزرگ با تجهیزات پیشرفته</p>
+        </div>
+        <div
+          class="service-card desktop:w-[90%] mobile:w-[60%] mx-auto p-[24px] rounded-[14px] bg-white shadow flex flex-col gap-4 hover:shadow-lg transition-all duration-200 cursor-pointer hover:-translate-y-3 hover:scale-101"
+          style="opacity:0; transform:translateY(20px);">
+          <img src="./src/img/services/ARMA.svg" alt="" class="w-[40px]">
+          <h3 class="font-text font-600 desktop:text-[20px] mobile:text-xl leading-7 text-primary">
+            درمان رفلاکس</h3>
+          <p class="font-text font-400 desktop:text-[14px] mobile:text-base leading-[160%] text-[#606F85]">
+            درمان تخصصی ریفلاکس معده و سوزش سر دل
+          </p>
+        </div>
+        <div
+          class="service-card desktop:w-[90%] mobile:w-[60%] mx-auto p-[24px] rounded-[14px] bg-white shadow flex flex-col gap-4 hover:shadow-lg transition-all duration-200 cursor-pointer hover:-translate-y-3 hover:scale-101"
+          style="opacity:0; transform:translateY(20px);">
+          <img src="./src/img/services/liver.svg" alt="" class="w-[40px]">
+          <h3 class="font-text font-600 desktop:text-[20px] mobile:text-xl leading-7 text-primary">
+            بیماری‌های کبد</h3>
+          <p class="font-text font-400 desktop:text-[14px] mobile:text-base leading-[160%] text-[#606F85]">
+            تشخیص و درمان کبد چرب، هپاتیت و سایر
+            بیماری‌های کبدی</p>
+        </div>
+        <div
+          class="service-card desktop:w-[90%] mobile:w-[60%] mx-auto p-[24px] rounded-[14px] bg-white shadow flex flex-col gap-4 hover:shadow-lg transition-all duration-200 cursor-pointer hover:-translate-y-3 hover:scale-101"
+          style="opacity:0; transform:translateY(20px);">
+          <img src="./src/img/services/botox.svg" alt="" class="w-[40px]">
+          <h3 class="font-text font-600 desktop:text-[20px] mobile:text-xl leading-7 text-primary">
+            بوتاکس معده و لاغری</h3>
+          <p class="font-text font-400 desktop:text-[14px] mobile:text-base leading-[160%] text-[#606F85]">
+            انجام آزمایش‌ها و تست‌های تخصصی گوارش و
+            کبد</p>
+        </div>
+        <div
+          class="service-card desktop:w-[90%] mobile:w-[60%] mx-auto p-[24px] rounded-[14px] bg-white shadow flex flex-col gap-4 hover:shadow-lg transition-all duration-200 cursor-pointer hover:-translate-y-3 hover:scale-101"
+          style="opacity:0; transform:translateY(20px);">
+          <img src="./src/img/services/medicine.svg" alt="" class="w-[40px]">
+          <h3 class="font-text font-600 desktop:text-[20px] mobile:text-xl leading-7 text-primary">
+            درمان دارویی</h3>
+          <p class="font-text font-400 desktop:text-[14px] mobile:text-base leading-[160%] text-[#606F85]">
+            تجویز و نظارت بر درمان‌های دارویی تخصصی
+            گوارش </p>
+        </div>
+      </div>
+      <!--#endregion services-content-->
+    </div>
+    <!--#endregion services-->
+    <!--#region about-->
+    <div class="about py-[16px] desktop:px-[120px] desktop:mt-[16px] mobile:mt-[8px] box-border overflow-x-hidden">
+      <!--#region about-img-->
+      <div class="about-img relative">
+        <img src="./src/img/about/about-img.png" alt="" class="desktop:w-[500px] mobile:[400px]">
+        <div class="w-[239px] h-[101px] bg-white absolute z-10 rounded-[16px] p-[24px]"></div>
+      </div>
+      <!--#endregion about-img-->
+      <!--#region about-text-->
+      <div class="about-text"></div>
+      <!--#endregion about-text-->
+    </div>
+    <!--#endregion about-->
   </main>
   <!--#endregion main-->
+  <!--#region script-->
+  <script src="./src/js/main.js"></script>
+  <!--#endregion script-->
+</body>
 </body>
 
 </html>
