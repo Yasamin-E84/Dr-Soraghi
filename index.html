@@ -522,21 +522,23 @@
         <h2 class="font-text font-700 text-[22px] mobile:text-2xl leading-[120%] text-primary text-center">
           کلیپ‌های آموزشی
         </h2>
-        <p class="font-text text-[#4A5565] desktop:text-[16px] mobile:text-[14px] leading-[120%] font-500 text-center max-w-[700px]">
+        <p
+          class="font-text text-[#4A5565] desktop:text-[16px] mobile:text-[14px] leading-[120%] font-500 text-center max-w-[700px]">
           آموزش‌های تخصصی برای آگاهی بیشتر شما
         </p>
       </div>
 
       <div class="videos-center grid desktop:grid-cols-3 mobile:grid-cols-1 gap-6 w-full desktop:px-[120px]">
         <!-- video 1 -->
-        <div class="video-card bg-white rounded-2xl shadow-md overflow-hidden cursor-pointer">
+        <div
+          class="video-card bg-white rounded-2xl shadow-md overflow-hidden cursor-pointer mobile:w-[80%] mx-auto desktop:w-full">
           <div class="relative">
             <img src="./src/img/videos/thumb3.png" alt="علائم هشداردهنده بیماری‌های گوارشی" class="w-full object-cover">
             <button
               class="absolute inset-0 flex items-center justify-center bg-black/25 hover:bg-black/30 transition-colors">
               <span class="w-14 h-14 bg-white/90 rounded-full flex items-center justify-center">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M8 5v14l11-7L8 5z" fill="#0B2E4A"/>
+                  <path d="M8 5v14l11-7L8 5z" fill="#0B2E4A" />
                 </svg>
               </span>
             </button>
@@ -550,14 +552,15 @@
         </div>
 
         <!-- video 2 -->
-        <div class="video-card bg-white rounded-2xl shadow-md overflow-hidden cursor-pointer">
+        <div
+          class="video-card bg-white rounded-2xl shadow-md overflow-hidden cursor-pointer mobile:w-[80%] mx-auto desktop:w-full">
           <div class="relative">
             <img src="./src/img/videos/thumb2.png" alt="آندوسکوپی یا بی‌هوشی؟" class="w-full object-cover">
             <button
               class="absolute inset-0 flex items-center justify-center bg-black/25 hover:bg-black/30 transition-colors">
               <span class="w-14 h-14 bg-white/90 rounded-full flex items-center justify-center">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M8 5v14l11-7L8 5z" fill="#0B2E4A"/>
+                  <path d="M8 5v14l11-7L8 5z" fill="#0B2E4A" />
                 </svg>
               </span>
             </button>
@@ -571,14 +574,15 @@
         </div>
 
         <!-- video 3 -->
-        <div class="video-card bg-white rounded-2xl shadow-md overflow-hidden cursor-pointer">
+        <div
+          class="video-card bg-white rounded-2xl shadow-md overflow-hidden cursor-pointer mobile:w-[80%] mx-auto desktop:w-full">
           <div class="relative">
             <img src="./src/img/videos/thumb3.png" alt="درمان رفلاکس معده بدون دارو" class="w-full object-cover">
             <button
               class="absolute inset-0 flex items-center justify-center bg-black/25 hover:bg-black/30 transition-colors">
               <span class="w-14 h-14 bg-white/90 rounded-full flex items-center justify-center">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M8 5v14l11-7L8 5z" fill="#0B2E4A"/>
+                  <path d="M8 5v14l11-7L8 5z" fill="#0B2E4A" />
                 </svg>
               </span>
             </button>
@@ -593,6 +597,54 @@
       </div>
     </div>
     <!--#endregion videos-->
+    <!--#region location-->
+    <div class="location flex flex-col justify-center items-center desktop:mt-[24px] mobile:mt-[16px] py-[16px]">
+      <div class="location-header flex flex-col justify-center items-center gap-4 mb-8">
+        <h2 class="font-text font-700 text-[22px] mobile:text-2xl leading-[120%] text-primary text-center">
+          تماس با ما </h2>
+        <p
+          class="font-text text-[#4A5565] desktop:text-[16px] mobile:text-[14px] leading-[120%] font-500 text-center max-w-[700px]">
+          برای رزرو نوبت یا دریافت مشاوره با ما در تماس باشید </p>
+      </div>
+      <div class="location-content flex mobile:flex-col desktop:flex-row justify-center items-center gap-8">
+        <div class="location-content-info flex flex-col gap-y-[24px] w-1/2">
+          <div
+            class="location-info-address w-full h-auto border-box p-[24px] rounded-[14px] border-1 border-[#0000001A] bg-white flex flex-row gap-4 justify-start items-center">
+            <div class="bg-[#1E3A8A1A] rounded-10px desktop:w-[48px] desktop:h-[48px] mobile:w-[32px]"><img
+                src="./src/img/location/loc.svg" alt=""></div>
+            <div class="flex flex-col gap-y-2">
+              <h5 class="font-text text-[#1E2939] text-[16px] font-700">آدرس کلینیک</h5>
+              <p class="font-text text-[#4A5565] text-[12px] font-500 leading-[100%]">تهران ملاصدرا - خیابان شیراز
+                شمالی- کلینیک غرب - پلاک 185</p>
+            </div>
+          </div>
+          <div
+            class="location-info-address w-full h-auto border-box p-[24px] rounded-[14px] border-1 border-[#0000001A] bg-white flex flex-row gap-4 justify-start items-center">
+            <div class="bg-[#1E3A8A1A] rounded-10px desktop:w-[48px] desktop:h-[48px] mobile:w-[32px]"><img
+                src="./src/img/location/call.svg" alt=""></div>
+            <div class="flex flex-col gap-y-2">
+              <h5 class="font-text text-[#1E2939] text-[16px] font-700">شماره تماس</h5>
+              <p class="font-text text-[#4A5565] text-[12px] font-500 leading-[100%]">۰۲۱-۸۸۷۷۶۶۵۵ <br /> ۰۹۹۰-۷۳۵-۴۳۷۳
+              </p>
+            </div>
+          </div>
+          <div
+            class="location-info-address w-full h-auto border-box p-[24px] rounded-[14px] border-1 border-[#0000001A] bg-white flex flex-row gap-4 justify-start items-center">
+            <div class="bg-[#1E3A8A1A] rounded-10px desktop:w-[48px] desktop:h-[48px] mobile:w-[32px]"><img
+                src="./src/img/location/hours.svg" alt=""></div>
+            <div class="flex flex-col gap-y-2">
+              <h5 class="font-text text-[#1E2939] text-[16px] font-700">ساعات کاری</h5>
+              <p class="font-text text-[#4A5565] text-[12px] font-500 leading-[100%]">شنبه تا چهارشنبه: ۱۵:۰۰ - <br />
+                ۲۰:۰۰ پنج‌شنبه و جمعه: تعطیل</p>
+            </div>
+          </div>
+        </div>
+        <div class="location-content-map w-1/2">
+          <img src="./src/img/location/map.png" alt="">
+        </div>
+      </div>
+    </div>
+    <!--#endregion location-->
   </main>
   <!--#endregion main-->
   <!--#region script-->
