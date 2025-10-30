@@ -1,0 +1,18 @@
+@font-face {
+  font-family: "farsi-text";
+  src: url("../fonts/Vazir-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "farsi-number";
+  src: url("../fonts/Vazir-Regular-FD.ttf") format("truetype");
+}
+
+@theme {
+  --font-text: "farsi-text", sans-serif;
+  --font-number: "farsi-number", sans-serif;
+  --color-primary: #1e3a8a;
+  --color-secondary: #34A6C1;
+  --breakpoint-mobile: 340px;
+  --breakpoint-desktop: 1024px;
+}

@@ -1,13 +1,89 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="rtl">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dr Soraghi</title>
   <link rel="stylesheet" href="./src/css/output.css">
+  <link rel="stylesheet" href="./src/css/output.css">
   <link rel="shortcut icon" href="./src/img/header/favicon.ico" type="image/x-icon">
 </head>
+
 <body>
-  
+  <!--#region main-->
+  <main class="w-screen h-screen">
+    <!--#region header-->
+    <header class="flex justify-between items-center p-6">
+      <!--#region header-right-->
+      <div class="header-right flex items-center gap-4">
+        <img src="./src/img/header/logo.png" alt="Dr Soraghi Logo" class="header-logo mobile:w-[40px] desktop:w-[48px]">
+        <h1 class="header-title text-primary font-text font-700 leading-[120%] desktop:text-2xl mobile:text-[20px]">دکتر
+          عبدالرضا سراقی</h1>
+      </div>
+      <!--#endregion header-right-->
+      <!--#region header-desktop-left-->
+      <div class="header-mobile-left mobile:hidden desktop:flex desktop:gap-[32px] w-fit justify-center items-center">
+        <!--#region header-left-nav-->
+        <nav class="flex gap-[32px] justify-center items-center">
+          <div
+            class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">
+            خانه
+          </div>
+          <div
+            class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">
+            خدمات
+          </div>
+          <div
+            class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">
+            درباره‌ما
+          </div>
+          <div
+            class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">
+            پزشکان
+          </div>
+          <div
+            class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">
+            تماس
+          </div>
+        </nav>
+        <!--#endregion header-left-nav-->
+        <!--#region header-left-signin-->
+        <div
+          class="w-[132px] h-[36px] rounded-[8px] bg-primary flex px-[12px] py-[8px] gap-[8px] items-center justify-center cursor-pointer hover:opacity-90 transition-all duration-200">
+          <img src="./src/img/header/signin.svg" alt="">
+          <span class="font-text font-500 leading-[100%] text-[14px] text-white ">ورود / ثبت‌نام</span>
+        </div>
+        <!--#endregion header-left-signin-->
+      </div>
+      <!--#endregion header-desktop-left-->
+      <!--#region header-mobile-left-->
+      <div class="mobile-hamburger desktop:hidden mobile:visible">
+        <div class="mobile-hamburger-icon group"></div>
+          <img src="./src/img/header/menu.svg" alt="Menu Icon" class="w-[24px] h-[24px] cursor-pointer peer">
+          <div class="fixed top-0 left-0 h-screen w-64 bg-white shadow-lg transform -translate-x-full peer-hover:translate-x-0 hover:translate-x-0 transition-transform duration-300 ease-in-out flex flex-col justify-between p-6">
+        <nav class="flex flex-col gap-6">
+          <div class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">خانه</div>
+          <div class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">خدمات</div>
+          <div class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">درباره‌ما</div>
+          <div class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">پزشکان</div>
+          <div class="nav-content font-text font-500 text-[16px] leading-[24px] text-[#364153] hover:text-secondary transition-all duration-200 cursor-pointer">تماس</div>
+        </nav>
+        <div class="w-full h-[36px] rounded-[8px] bg-primary flex px-[12px] py-[8px] gap-[8px] items-center justify-center cursor-pointer hover:opacity-90 transition-all duration-200">
+          <img src="./src/img/header/signin.svg" alt="">
+          <span class="font-text font-500 leading-[100%] text-[14px] text-white">ورود / ثبت‌نام</span>
+        </div>
+          </div>
+        </div>
+      </div>
+      <!--#endregion header-mobile-left-->
+    </header>
+    <!--#endregion header-->
+    <!--#region banner-->
+    <div class="banner flex mobile:flex-col desktop:flex-row "></div>
+    <!--#endregion banner-->
+  </main>
+  <!--#endregion main-->
 </body>
+
 </html>
